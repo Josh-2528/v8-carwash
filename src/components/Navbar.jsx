@@ -8,7 +8,7 @@ export default function Navbar() {
   const isHome = location.pathname === '/'
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-navy/95 backdrop-blur-sm border-b border-white/10">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <Link to="/" className="text-white font-black text-xl tracking-tight">
@@ -20,28 +20,28 @@ export default function Navbar() {
             <Link
               to="/"
               className={`text-sm font-medium transition-colors ${
-                isHome ? 'text-white' : 'text-gray-400 hover:text-white'
+                isHome ? 'text-white' : 'text-text-muted hover:text-white'
               }`}
             >
               Home
             </Link>
             <a
               href={isHome ? '#locations' : '/#locations'}
-              className="text-sm font-medium text-gray-400 hover:text-white transition-colors"
+              className="text-sm font-medium text-text-muted hover:text-white transition-colors"
             >
               Locations
             </a>
             <Link
               to="/rocket-wash"
               className={`text-sm font-medium transition-colors ${
-                !isHome ? 'text-white' : 'text-gray-400 hover:text-white'
+                !isHome ? 'text-white' : 'text-text-muted hover:text-white'
               }`}
             >
               Rocket Wash
             </Link>
             <a
               href="tel:0290904478"
-              className="bg-red text-white text-sm font-semibold px-5 py-2 rounded-lg hover:bg-red-dark transition-colors"
+              className="bg-neon-red text-white text-sm font-semibold px-5 py-2 rounded-lg hover:bg-neon-red-dark transition-colors glow-red-btn"
             >
               Call Us
             </a>
@@ -66,7 +66,7 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-navy border-t border-white/10">
+        <div className="md:hidden bg-dark border-t border-white/5">
           <div className="px-4 py-4 space-y-3">
             <Link
               to="/"
@@ -78,20 +78,20 @@ export default function Navbar() {
             <a
               href={isHome ? '#locations' : '/#locations'}
               onClick={() => setOpen(false)}
-              className="block text-gray-400 font-medium"
+              className="block text-text-muted font-medium"
             >
               Locations
             </a>
             <Link
               to="/rocket-wash"
               onClick={() => setOpen(false)}
-              className="block text-gray-400 font-medium"
+              className="block text-text-muted font-medium"
             >
               Rocket Wash
             </Link>
             <a
               href="tel:0290904478"
-              className="block bg-red text-white text-center font-semibold px-5 py-2.5 rounded-lg"
+              className="block bg-neon-red text-white text-center font-semibold px-5 py-2.5 rounded-lg"
             >
               Call Us
             </a>
