@@ -8,10 +8,10 @@ export default function Navbar() {
   const isHome = location.pathname === '/'
 
   return (
-    <nav className="fixed top-0 left-0 right-0 z-50 bg-dark/90 backdrop-blur-md border-b border-white/5">
+    <nav className="fixed top-0 left-0 right-0 z-50 bg-white/95 backdrop-blur-md border-b border-gray-200">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link to="/" className="text-white font-black text-xl tracking-tight">
+          <Link to="/" className="text-blue font-black text-xl tracking-tight">
             V8 AUTO CARWASH
           </Link>
 
@@ -20,28 +20,28 @@ export default function Navbar() {
             <Link
               to="/"
               className={`text-sm font-medium transition-colors ${
-                isHome ? 'text-white' : 'text-text-muted hover:text-white'
+                isHome ? 'text-blue' : 'text-gray-500 hover:text-blue'
               }`}
             >
               Home
             </Link>
             <a
               href={isHome ? '#locations' : '/#locations'}
-              className="text-sm font-medium text-text-muted hover:text-white transition-colors"
+              className="text-sm font-medium text-gray-500 hover:text-blue transition-colors"
             >
               Locations
             </a>
             <Link
               to="/rocket-wash"
               className={`text-sm font-medium transition-colors ${
-                !isHome ? 'text-white' : 'text-text-muted hover:text-white'
+                !isHome ? 'text-blue' : 'text-gray-500 hover:text-blue'
               }`}
             >
               Rocket Wash
             </Link>
             <a
               href="tel:0290904478"
-              className="bg-neon-red text-white text-sm font-semibold px-5 py-2 rounded-lg hover:bg-neon-red-dark transition-colors glow-red-btn"
+              className="bg-red text-white text-sm font-semibold px-5 py-2 rounded-lg hover:bg-red-dark transition-colors"
             >
               Call Us
             </a>
@@ -50,7 +50,7 @@ export default function Navbar() {
           {/* Mobile menu button */}
           <button
             onClick={() => setOpen(!open)}
-            className="md:hidden text-white p-2"
+            className="md:hidden text-gray-700 p-2"
             aria-label="Toggle menu"
           >
             <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -66,32 +66,32 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       {open && (
-        <div className="md:hidden bg-dark border-t border-white/5">
+        <div className="md:hidden bg-white border-t border-gray-200">
           <div className="px-4 py-4 space-y-3">
             <Link
               to="/"
               onClick={() => setOpen(false)}
-              className="block text-white font-medium"
+              className="block text-blue font-medium"
             >
               Home
             </Link>
             <a
               href={isHome ? '#locations' : '/#locations'}
               onClick={() => setOpen(false)}
-              className="block text-text-muted font-medium"
+              className="block text-gray-600 font-medium"
             >
               Locations
             </a>
             <Link
               to="/rocket-wash"
               onClick={() => setOpen(false)}
-              className="block text-text-muted font-medium"
+              className="block text-gray-600 font-medium"
             >
               Rocket Wash
             </Link>
             <a
               href="tel:0290904478"
-              className="block bg-neon-red text-white text-center font-semibold px-5 py-2.5 rounded-lg"
+              className="block bg-red text-white text-center font-semibold px-5 py-2.5 rounded-lg"
             >
               Call Us
             </a>

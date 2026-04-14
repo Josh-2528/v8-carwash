@@ -1,13 +1,15 @@
 @import "tailwindcss";
 
 @theme {
-  --color-dark: #0D0D0D;
-  --color-dark-card: #1A1A1A;
-  --color-dark-lighter: #242424;
-  --color-neon-red: #FF1744;
-  --color-neon-red-dark: #d50032;
-  --color-neon-blue: #2979FF;
-  --color-text-muted: #B0B0B0;
+  --color-blue: #1A56DB;
+  --color-blue-light: #3B82F6;
+  --color-blue-soft: #DBEAFE;
+  --color-blue-bg: #EFF6FF;
+  --color-blue-dark: #1E3A5F;
+  --color-red: #E63946;
+  --color-red-dark: #c5303c;
+  --color-section: #F0F4F8;
+  --color-body: #1F2937;
   --font-sans: 'Inter', system-ui, sans-serif;
 }
 
@@ -18,8 +20,8 @@ html {
 body {
   margin: 0;
   font-family: var(--font-sans);
-  background-color: #0D0D0D;
-  color: #ffffff;
+  background-color: #ffffff;
+  color: #1F2937;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -33,20 +35,4 @@ body {
 .fade-in.visible {
   opacity: 1;
   transform: translateY(0);
-}
-
-.glow-red {
-  box-shadow: 0 0 20px rgba(255, 23, 68, 0.15), 0 0 60px rgba(255, 23, 68, 0.05);
-}
-
-.glow-blue {
-  box-shadow: 0 0 20px rgba(41, 121, 255, 0.15), 0 0 60px rgba(41, 121, 255, 0.05);
-}
-
-.glow-red-btn {
-  box-shadow: 0 0 20px rgba(255, 23, 68, 0.3);
-}
-
-.glow-red-btn:hover {
-  box-shadow: 0 0 30px rgba(255, 23, 68, 0.5);
 }
